@@ -1,8 +1,6 @@
 Hello!. Welcome to my git profile.
 I have some old projects that might not work that i am not supporting anymore.
-I am a Full-Stack developer with 3 years of experience.
-I am more Back-End oriented developer.
 
-I also have knowlage with NoSql and Mysql databases.
-AWS: S3 buckets, EKS, ECS, EBC
-Great knowlage in linux containers, how they built and how they work.
+well... how times have changed. From writing code by hand and loving it, now - letting the AI write the code and making sure the structure is correct...
+I do not like it... but this is how is it right now... and adaptation is key in a fast moving world.
+Let's see hhh maybe we go back to coding sometime :)
